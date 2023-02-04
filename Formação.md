@@ -15,3 +15,7 @@
 [Power Apps - Complete Guide to Microsoft PowerApps](https://www.udemy.com/course/complete-guide-to-microsoft-powerapps-basic-to-advanced/) <br>
 
 Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
+
+**Outros**
+
+[Coleção videos Power Apps](https://www.youtube.com/watch?v=iv1VKzoGnZ4&list=PLmOO8X35BgB2Tjw8cghosUfzPLcYfzA2n) <br>
