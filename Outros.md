@@ -3,6 +3,7 @@
 **Dicas e Ideias**
 
 [Como compartilhar um site do Sharepoint ou compartilhar app do Power Apps com pessoas externas](https://www.youtube.com/watch?v=AScfqQLxBLU) <br>
+[Flow Approvals Cookbook](https://www.youtube.com/playlist?list=PLTyFh-qDKAiFUGTtwSwFT79Y7_jq_Aipe) <br>
 
 **Exemplos de Apps**
 
