@@ -25,6 +25,6 @@ Seguir para certificação ...
 [PL-100 Certification Exam Preparation Workshop | Power Platform App Maker Associate - Fast-Track](https://www.youtube.com/watch?v=UPAP3nDQu-Q) <br>
 [Microsoft Power Platform Functional Consultant | PL-200 | Exam Preparation](https://www.youtube.com/watch?v=EheTYqbYrS8) <br>
 
-
+Seguir para certificação ...
 
 
