@@ -3,6 +3,7 @@
 [Criando um aplicativo do zero no Power Apps](https://www.youtube.com/watch?v=e7zYg8Oiw6w&list=PLDUa2NNytcFItJtegxdUzC1wN1LSP6Ajv) <br>
 [Aplicativo de Restaurante com Power Apps](https://www.youtube.com/watch?v=TbwEyEIr4ms&list=PLxjKFMYkZ9OdXiNeWIrw5vSbiSMpSxuLu) <br>
 [Construindo um App financeiro com Power Apps](https://www.youtube.com/watch?v=joeU-rZyrPA) <br>
+[Criando App do zero pelo Power Apps - Cadastro, Controle e Inspeção de Extintores](https://www.youtube.com/watch?v=RmrBp_GLVlI) <br>
 [Gerenciando Apontamento de Horas em Projetos com SharePoint](https://www.youtube.com/watch?v=59tuesaCChM&list=PLVyh_84W4HDbaCOwbk9Ntfap1hWPXl-C_&index=1) <br>
 [App DO ZERO no Power Apps - Academia](https://www.youtube.com/watch?v=WriWwx9zwpk) <br>
 [Aplicativo COMPLETO para Reembolso com Anexos - Passo a Passo no Microsoft Power Apps](https://www.youtube.com/watch?v=Dro3Kq9tCkM) <br>
