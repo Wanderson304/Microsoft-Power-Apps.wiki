@@ -19,7 +19,8 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 
 **Outros**
 
-[Coleção videos Power Apps](https://www.youtube.com/watch?v=iv1VKzoGnZ4&list=PLmOO8X35BgB2Tjw8cghosUfzPLcYfzA2n) <br>
+[Coleção videos I Power Apps](https://www.youtube.com/watch?v=iv1VKzoGnZ4&list=PLmOO8X35BgB2Tjw8cghosUfzPLcYfzA2n) <br>
+[Coleção videos II Power Apps](https://www.youtube.com/watch?v=iv1VKzoGnZ4&list=PLmOO8X35BgB2Tjw8cghosUfzPLcYfzA2n) <br>
 [Construindo Aplicativo Offline com Microsoft PowerApps - Parte 1](https://www.youtube.com/watch?v=Br-7Pcx8qzM) <br>
 [Construindo Aplicativo Offline com Microsoft PowerApps - Parte 2](https://www.youtube.com/watch?v=HQTI5obIbHc) <br>
 [Construindo Aplicativo Offline com Microsoft PowerApps - Parte 3](https://www.youtube.com/watch?v=vtGGSck1JI0) <br>
