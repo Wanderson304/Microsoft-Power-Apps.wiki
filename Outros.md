@@ -2,7 +2,7 @@
 
 [PL-400: Microsoft Power Platform Developer](https://www.udemy.com/course/pl-400-microsoft-power-platform-developer-course/) <br>
 [Trabalhar com portais do Power Apps](https://learn.microsoft.com/pt-br/training/paths/work-power-apps-portals/) <br>
-[Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/training/modules/portals-administration/) <br>
+[Aplicativo controlado por modelo - Dynamics 365](https://www.udemy.com/course/aplicativo-controlado-por-modelo-dynamics-365/) <br>
 
 **Dicas e Ideias**
 
