@@ -1,6 +1,7 @@
 **Formação**
 
 [Doc Power Platform](https://learn.microsoft.com/en-us/power-platform/) <br>
+[Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/training/modules/portals-administration/) <br>
 
 
 [Introdução Power Platform](https://www.youtube.com/playlist?list=PLiwjOtI_zamP-q4_0cj91f_qincdi3nni) - OK <br>
