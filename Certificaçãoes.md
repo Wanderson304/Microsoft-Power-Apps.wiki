@@ -20,10 +20,19 @@ Seguir para certificação ...
 [Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
 [Orientações sobre a certificação](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4CcQL) <br>
 
+_Cursos_
+
+[????]() <br>
+[????]() <br>
+
+_Testes_
+
 [Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA) <br>
 [PL 200 Microsoft Power Platform Functional Consultant Latest Real exam question and answers](https://www.youtube.com/watch?v=AxCh0IDwDeM) <br>
 [PL-100 Certification Exam Preparation Workshop | Power Platform App Maker Associate - Fast-Track](https://www.youtube.com/watch?v=UPAP3nDQu-Q) <br>
 [Microsoft Power Platform Functional Consultant | PL-200 | Exam Preparation](https://www.youtube.com/watch?v=EheTYqbYrS8) <br>
+[Série de testes PL-200](https://www.youtube.com/watch?v=AxCh0IDwDeM&list=PL40r52qR0rGEhJ4eLmzN7dqUP46XruztI)<br>
+[Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA&t=13s) <br>
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
 
@@ -34,7 +43,15 @@ Seguir para certificação ...
 [Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/pl-100) <br>
 [Orientações sobre a certificação](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4CcQL) <br>
 
-[????]() <br>
+_Cursos_
+
+[Live session on PL-100: Microsoft Power Platform App Maker](https://www.youtube.com/watch?v=S5YvDha5KxI) <br>
+[PL 100 - Power Platform App Maker Associate](https://www.youtube.com/watch?v=EG7apMyrgAg) <br>
+
+_Testes_
+
+[PL-100 Microsoft Power Platform App Maker Real Exam Questions & Answers](https://www.youtube.com/watch?v=8CigryUnQRY) <br>
+[PL-100 Certification Exam Preparation Workshop | Power Platform App Maker Associate - Fast-Track](https://www.youtube.com/watch?v=UPAP3nDQu-Q) <br>
 
 Seguir para certificação ...
 
