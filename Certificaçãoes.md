@@ -25,6 +25,8 @@ _Cursos_
 [????]() <br>
 [????]() <br>
 
+[Leitura oficia](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
+
 _Testes_
 
 [Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA) <br>
