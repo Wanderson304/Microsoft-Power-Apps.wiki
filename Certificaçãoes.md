@@ -4,14 +4,14 @@
 
 **PL-900**
 
+[Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
+[Ultima leitura - trilha oficial Microsoft II - libera Voucher](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/3127bg3ee7z0?WT.mc_id=cloudskillschallenge_B7BFF832-B9EC-495C-8213-26471EB30B38) <br>
+
 [Exame PL-900 - Power Platform ](https://www.youtube.com/playlist?list=PLiwjOtI_zamO00oSm4yZZk6Xlle9V238O) <br>
 [Certificação em Low-code e BI? Gratuita? Conhecendo o exame PL-900!](https://www.youtube.com/watch?v=-fgbkgMOmwk) <br>
 [COMO TIRAR CERTIFICAÇÃO POWER PLATFORM GRATUITA: DESAFIO DOS 10 DIAS | PL-900 | POWER BI, POWER APPS](https://www.youtube.com/watch?v=GjSIJCDWmJk) <br>
 [Exam PL-900](https://www.youtube.com/watch?v=WTuQ0ecpU7c&list=PLiwjOtI_zamO00oSm4yZZk6Xlle9V238O) <br>
 [PL-900 | Microsoft Power Platform Fundamentals Certification | Questions](https://www.youtube.com/watch?v=obLTYS443SE&list=PLQ2ktTy9rkliMcsm_ItoNQFLxiEnBOUdo) <br>
-
-[Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
-[Ultima leitura - trilha oficial Microsoft II - libera Voucher](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/3127bg3ee7z0?WT.mc_id=cloudskillschallenge_B7BFF832-B9EC-495C-8213-26471EB30B38) <br>
 
 Seguir para certificação ...
 
