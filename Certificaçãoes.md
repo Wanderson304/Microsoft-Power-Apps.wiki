@@ -12,7 +12,7 @@
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
 
-Seguir para certificação ...
+[[ Seguir para certificação ... ]]
 
 **PL-200**
 
