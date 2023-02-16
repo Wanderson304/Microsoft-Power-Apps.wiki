@@ -21,6 +21,8 @@
 
 Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
 
+[[ Siga para o exame PL-200 ...]] <br>
+
 **Outros**
 
 [Coleção videos I Power Apps](https://www.youtube.com/watch?v=iv1VKzoGnZ4&list=PLmOO8X35BgB2Tjw8cghosUfzPLcYfzA2n) <br>
