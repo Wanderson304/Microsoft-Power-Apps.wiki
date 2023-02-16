@@ -12,7 +12,7 @@
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
 
-[[ Seguir para certificação ... ]]
+[[ Seguir para certificação PL-900 ]]
 
 **PL-200**
 
@@ -37,7 +37,7 @@ _Testes_
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
 
-Seguir para certificação ...
+[[ Seguir para certificação PL-200]]
 
 **PL-100**
 
@@ -57,6 +57,6 @@ _Testes_
 [PL-100 Microsoft Power Platform App Maker Real Exam Questions & Answers](https://www.youtube.com/watch?v=8CigryUnQRY) <br>
 [PL-100 Certification Exam Preparation Workshop | Power Platform App Maker Associate - Fast-Track](https://www.youtube.com/watch?v=UPAP3nDQu-Q) <br>
 
-Seguir para certificação ...
+[[ Seguir para certificação PL-100 ]]
 
 
