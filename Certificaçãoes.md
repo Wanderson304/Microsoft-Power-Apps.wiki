@@ -21,8 +21,8 @@
 
 _Cursos_
 
-[????]() <br>
-[????]() <br>
+[Curso Consultor Funcional do Microsoft Power Platform](https://learn.microsoft.com/pt-br/training/courses/pl-200t00) <br>
+[Microsoft PL-200 Certification Exam: Power Platform](https://www.udemy.com/course/microsoft-pl-200-power-platform-functional-consultant/) <br>
 
 [Leitura oficia](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
 
