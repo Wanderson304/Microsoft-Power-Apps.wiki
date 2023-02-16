@@ -11,7 +11,6 @@
 [PL-900 | Microsoft Power Platform Fundamentals Certification | Questions](https://www.youtube.com/watch?v=obLTYS443SE&list=PLQ2ktTy9rkliMcsm_ItoNQFLxiEnBOUdo) <br>
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
-[Ultima leitura - trilha oficial Microsoft II - libera Voucher](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/3127bg3ee7z0?WT.mc_id=cloudskillschallenge_B7BFF832-B9EC-495C-8213-26471EB30B38) <br>
 
 Seguir para certificação ...
 
@@ -49,6 +48,9 @@ _Cursos_
 
 [Live session on PL-100: Microsoft Power Platform App Maker](https://www.youtube.com/watch?v=S5YvDha5KxI) <br>
 [PL 100 - Power Platform App Maker Associate](https://www.youtube.com/watch?v=EG7apMyrgAg) <br>
+
+[Ultima leitura - trilha oficial Microsoft I - libera Voucher](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/3127bg3ee7z0?WT.mc_id=cloudskillschallenge_B7BFF832-B9EC-495C-8213-26471EB30B38) <br>
+[Ultima leitura - trilha oficial Microsoft II](https://learn.microsoft.com/en-us/certifications/exams/pl-100) <br>
 
 _Testes_
 
