@@ -8,7 +8,7 @@
 [Introdução Power Platform II](https://www.youtube.com/watch?v=xIj9Yt7gWoE&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7) - OK <br>
 [O que é Power Apps - Hashtag](https://www.youtube.com/watch?v=q3-cIu6tvVM&list=PLxjKFMYkZ9OfedPKbV0SNkd_6CfvpbXAD&index=1) - OK <br>
 [Curso Power Platform completo e gratuito com certificado- O que é Power Platform?](https://www.youtube.com/watch?v=rzGvTW1qpf0) - OK <br>
-[Power Apps - Criando um app de controle de estoque](https://www.youtube.com/watch?v=7OlPaFc2mj4&list=PLiwjOtI_zamNg7hsdbHPSZO30RNomFExy&index=3)  - Aula 08 - 00:00:00 <br>
+[Power Apps - Criando um app de controle de estoque](https://www.youtube.com/watch?v=7OlPaFc2mj4&list=PLiwjOtI_zamNg7hsdbHPSZO30RNomFExy&index=3)  - Aula 04 - 00:00:00 <br>
 [Power Apps](https://www.youtube.com/watch?v=kZT0zaxR5nw&list=PLiwjOtI_zamOFjNWT2xYrijCoXTivaZex) - Aula 05 - 00:00:00 <br>
 [Power Automate](https://www.youtube.com/watch?v=-QkFDQ3NYg0&list=PLiwjOtI_zamMdMCXhcQc2ez4mwDw9gdGA) <br>
 [POWER APPS CURSO COMPLETO](https://www.youtube.com/watch?v=8QhIGgrCQ9w&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5) <br>
