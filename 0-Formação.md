@@ -13,14 +13,14 @@
 [Power Automate](https://www.youtube.com/watch?v=-QkFDQ3NYg0&list=PLiwjOtI_zamMdMCXhcQc2ez4mwDw9gdGA) <br>
 [POWER APPS CURSO COMPLETO](https://www.youtube.com/watch?v=8QhIGgrCQ9w&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5) <br>
 
+Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
+
 [[ Siga para o exame PL-900 ...]] <br>
 
 [Global Power Platform Bootcamp 2022](https://www.youtube.com/watch?v=Bdtqkf_2B1Y&list=PLflqe0iLuqJhfljsCNg0UsUuGzU3aGMUI) <br>
 [Aplicativos com Microsoft Power Apps: aprenda desenvolvendo](https://www.udemy.com/course/aplicativos-com-powerapps-aprenda-desenvolvendo/) <br>
 [Build Solutions with Power Apps, Power Automate & SharePoint](https://www.udemy.com/course/build-solutions-with-power-platform/) <br>
 [Power Apps - Complete Guide to Microsoft PowerApps](https://www.udemy.com/course/complete-guide-to-microsoft-powerapps-basic-to-advanced/) <br>
-
-Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
 
 [[ Siga para o exame PL-200 ...]] <br>
 
