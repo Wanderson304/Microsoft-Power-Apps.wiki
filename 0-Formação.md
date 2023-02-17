@@ -18,6 +18,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [[ Siga para o exame PL-900 ...]] <br>
 
 [Global Power Platform Bootcamp 2022](https://www.youtube.com/watch?v=Bdtqkf_2B1Y&list=PLflqe0iLuqJhfljsCNg0UsUuGzU3aGMUI) <br>
+[Aprenda SharePoint do zero com foco no negócio](https://www.udemy.com/course/aprenda-sharepoint-do-zero-com-foco-no-negocio/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_term=_._ag_114148736799_._ad_485704569539_._de_c_._dm__._pl__._ti_dsa-43413768253_._li_1031811_._pd__._&gclid=EAIaIQobChMIoL3J8umc9wIVBmGRCh3jhALuEAAYAyAAEgIWhvD_BwE) <br>
 [Aplicativos com Microsoft Power Apps: aprenda desenvolvendo](https://www.udemy.com/course/aplicativos-com-powerapps-aprenda-desenvolvendo/) <br>
 [Build Solutions with Power Apps, Power Automate & SharePoint](https://www.udemy.com/course/build-solutions-with-power-platform/) <br>
 [Power Apps - Complete Guide to Microsoft PowerApps](https://www.udemy.com/course/complete-guide-to-microsoft-powerapps-basic-to-advanced/) <br>
