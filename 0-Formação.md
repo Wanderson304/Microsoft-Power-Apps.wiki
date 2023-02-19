@@ -38,3 +38,4 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [Power Apps - Como impedir que o usuário veja a página do conteúdo do site do SharePoint](https://www.youtube.com/watch?v=MOSQaePGaW0) <br>
 [Crie e automatize agendamentos usando o SharePoint e o Power Automate](https://www.youtube.com/watch?v=lAWcRl72CVU) - [[TOP]]<br>
 [Power Platform -  Série de vídeos](https://www.youtube.com/playlist?list=PLHzrAtk7JoVR7lIhj1gx-ccNd-KZB0jlF) <br>
+[Restaurar um aplicativo de tela para uma versão anterior](https://learn.microsoft.com/pt-br/power-apps/maker/canvas-apps/restore-an-app) <br>
