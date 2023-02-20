@@ -10,3 +10,4 @@
 [Aplicativo COMPLETO para Reembolso com Anexos - Passo a Passo no Microsoft Power Apps](https://www.youtube.com/watch?v=Dro3Kq9tCkM) <br>
 [Build Timesheet Solution with PowerApps & SharePoint](https://www.udemy.com/course/timesheet-management-solution-with-powerapps/) <br>
 [Fluxo de férias](https://www.youtube.com/watch?v=coRyUYnbRAI) <br>
+[Construindo um aplicativo completo em Microsoft Power Apps para um time de futebol](https://www.youtube.com/watch?v=WyLXjlposGQ) <br>
