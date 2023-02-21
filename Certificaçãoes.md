@@ -11,6 +11,7 @@
 [PL-900 | Microsoft Power Platform Fundamentals Certification | Questions](https://www.youtube.com/watch?v=obLTYS443SE&list=PLQ2ktTy9rkliMcsm_ItoNQFLxiEnBOUdo) <br>
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
+[Rascunhos de leitura](https://onedrive.live.com/redir?resid=13191852B9D781BB%212835&page=Edit&wd=target%28Quick%20Notes.one%7Cdd91010b-9dda-4be6-99f7-5f4b0554a0d5%2FP%C3%A1gina%20sem%20T%C3%ADtulo%7Cf0ec11e5-1598-4678-8242-448d4f424433%2F%29&wdorigin=NavigationUrl) <br>
 
 [[ Seguir para certificação PL-900 ]]
 
