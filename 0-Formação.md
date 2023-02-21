@@ -3,7 +3,8 @@
 [Doc Power Platform doc geral](https://learn.microsoft.com/en-us/power-platform/) <br>
 [Doc Power Platform doc direta do Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/) <br>
 [Doc Power Apps limitações e problemas conhecidos](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-apps/connections/best-practices-when-updating-a-flow) <br>
-[Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/training/modules/portals-administration/) <br>
+[Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/training/modules/portals-administration/) - Curso <br>
+[Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/power-platform/admin/admin-documentation) - [[ Documentação ]]<br>
 
 
 [Introdução Power Platform](https://www.youtube.com/playlist?list=PLiwjOtI_zamP-q4_0cj91f_qincdi3nni) - OK <br>
