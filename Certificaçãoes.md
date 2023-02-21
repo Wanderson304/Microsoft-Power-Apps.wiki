@@ -4,7 +4,7 @@
 
 **PL-900**
 
-[Exame PL-900 - Power Platform ](https://www.youtube.com/playlist?list=PLiwjOtI_zamO00oSm4yZZk6Xlle9V238O) <br>
+[Exame PL-900 - Power Platform ](https://www.youtube.com/playlist?list=PLiwjOtI_zamO00oSm4yZZk6Xlle9V238O) - Aula 06 - ... <br>
 [Certificação em Low-code e BI? Gratuita? Conhecendo o exame PL-900!](https://www.youtube.com/watch?v=-fgbkgMOmwk) <br>
 [COMO TIRAR CERTIFICAÇÃO POWER PLATFORM GRATUITA: DESAFIO DOS 10 DIAS | PL-900 | POWER BI, POWER APPS](https://www.youtube.com/watch?v=GjSIJCDWmJk) <br>
 [Exam PL-900](https://www.youtube.com/watch?v=WTuQ0ecpU7c&list=PLiwjOtI_zamO00oSm4yZZk6Xlle9V238O) <br>
