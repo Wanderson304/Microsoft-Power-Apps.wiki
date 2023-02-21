@@ -41,8 +41,6 @@ _Testes_
 [Série de testes PL-200](https://www.youtube.com/watch?v=AxCh0IDwDeM&list=PL40r52qR0rGEhJ4eLmzN7dqUP46XruztI)<br>
 [Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA&t=13s) <br>
 
-[Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
-
 [[ Seguir para certificação PL-200]]
 
 **PL-100**
