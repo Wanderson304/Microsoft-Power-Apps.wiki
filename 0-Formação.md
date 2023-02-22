@@ -6,6 +6,7 @@
 [Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/training/modules/portals-administration/) - Curso <br>
 [Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/power-platform/admin/admin-documentation) - [[ Documentação ]]<br>
 [Portal de Administração do Power Platforme](https://admin.powerplatform.microsoft.com/) <br>
+[Power Apps Studio](https://make.powerapps.com/) <br>
 
 
 [Introdução Power Platform](https://www.youtube.com/playlist?list=PLiwjOtI_zamP-q4_0cj91f_qincdi3nni) - OK <br>
