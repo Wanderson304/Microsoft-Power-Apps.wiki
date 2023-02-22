@@ -2,6 +2,10 @@
 
 [Doc O que é um gateway de dados local?](https://learn.microsoft.com/pt-br/power-apps/maker/canvas-apps/gateway-reference) <br>
 [Doc conectores](https://learn.microsoft.com/pt-br/power-apps/maker/canvas-apps/connections-list) <br>
+[Doc Documentação de conectores do Power Platform e dos Aplicativos Lógicos do Azure](https://learn.microsoft.com/pt-br/connectors/) <br>
+[Doc Criar um conector personalizado do zero](https://learn.microsoft.com/pt-br/connectors/custom-connectors/define-blank) <br>
+
+[Usar conectores personalizados em um aplicativo de tela do Power Apps](https://learn.microsoft.com/pt-br/training/modules/use-custom-connectors-in-powerapps-canvas-app/) <br>
 
 **Outros**
 
