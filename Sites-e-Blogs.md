@@ -5,3 +5,5 @@
 [RezaDorrani](https://www.youtube.com/@RezaDorrani/playlists) - Canal YouTube<br>
 [Eduardo Amaral - Power Apps - Power Automate](https://www.youtube.com/@EduardoAmaralPowerApps) - Canal YouTube <br> 
 [Ronan Vico](https://www.youtube.com/@RonanVico) - Canal YouTube <br>
+[Rudimar - Power Apps](https://www.youtube.com/@RudimarPowerApps/playlists) <br>
+[Camaro Apps](https://www.youtube.com/@camaroapps) <br>
