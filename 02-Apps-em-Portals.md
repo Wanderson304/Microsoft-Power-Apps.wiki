@@ -1,4 +1,4 @@
-**Portal**
+**Apps em Portals**
 
 [Doc Portals](https://learn.microsoft.com/pt-br/power-apps/maker/portals/) <br>
 [Doc O que são os portais do Power Apps?](https://learn.microsoft.com/pt-br/power-apps/maker/portals/overview) <br>
