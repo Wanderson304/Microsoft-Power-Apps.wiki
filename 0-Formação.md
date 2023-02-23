@@ -46,3 +46,4 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [Power Platform -  Série de vídeos](https://www.youtube.com/playlist?list=PLHzrAtk7JoVR7lIhj1gx-ccNd-KZB0jlF) <br>
 [Restaurar um aplicativo de tela para uma versão anterior](https://learn.microsoft.com/pt-br/power-apps/maker/canvas-apps/restore-an-app) <br>
 [Power-Apps: como criar um popup de confirmação antes de deletar um registro?](https://www.youtube.com/watch?v=7LRekHRYlhU) - [[TOP]]
+[POWER APPS - FILTRANDO CONTEÚDO DA GALERIA](https://www.youtube.com/watch?v=OZRLNJx8dhw) <br>
