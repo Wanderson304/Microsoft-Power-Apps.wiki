@@ -33,7 +33,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 
 **Outros**
 
-[Build Your First Canvas Power Apps Tutorial [Hands-On Course](https://www.youtube.com/watch?v=PEM5f9Xvn4g) <br>
+[Build Your First Canvas Power Apps Tutorial - Hands-On Course](https://www.youtube.com/watch?v=PEM5f9Xvn4g) <br>
 [Coleção videos I Power Apps](https://www.youtube.com/watch?v=iv1VKzoGnZ4&list=PLmOO8X35BgB2Tjw8cghosUfzPLcYfzA2n) <br>
 [Coleção videos II Power Apps](https://www.youtube.com/watch?v=iv1VKzoGnZ4&list=PLmOO8X35BgB2Tjw8cghosUfzPLcYfzA2n) <br>
 [Coleção videos II](https://www.youtube.com/watch?v=CubdnBklOzg&list=PLcwrIWK7WBcRyFBAFeC-Ws8kJYAGTc8Qi&index=1) <br>
@@ -45,3 +45,4 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [Crie e automatize agendamentos usando o SharePoint e o Power Automate](https://www.youtube.com/watch?v=lAWcRl72CVU) - [[TOP]]<br>
 [Power Platform -  Série de vídeos](https://www.youtube.com/playlist?list=PLHzrAtk7JoVR7lIhj1gx-ccNd-KZB0jlF) <br>
 [Restaurar um aplicativo de tela para uma versão anterior](https://learn.microsoft.com/pt-br/power-apps/maker/canvas-apps/restore-an-app) <br>
+[Power-Apps: como criar um popup de confirmação antes de deletar um registro?](https://www.youtube.com/watch?v=7LRekHRYlhU) - [[TOP]]
