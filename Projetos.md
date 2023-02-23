@@ -3,7 +3,7 @@
 [Power Apps de cadastro](https://www.youtube.com/watch?v=e7zYg8Oiw6w&list=PLDUa2NNytcFItJtegxdUzC1wN1LSP6Ajv) <br>
 [Criando um aplicativo do zero no Power Apps](https://www.youtube.com/watch?v=e7zYg8Oiw6w&list=PLDUa2NNytcFItJtegxdUzC1wN1LSP6Ajv) <br>
 [Aplicativo de Restaurante com Power Apps](https://www.youtube.com/watch?v=TbwEyEIr4ms&list=PLxjKFMYkZ9OdXiNeWIrw5vSbiSMpSxuLu) <br>
-[Construindo um App financeiro com Power Apps](https://www.youtube.com/watch?v=joeU-rZyrPA) <br>
+[Construindo um App financeiro com Power Apps](https://www.youtube.com/watch?v=joeU-rZyrPA) - [[Ensina a criar conta de Desenvolvimento]]<br>
 [Aplicativo Reembolso de Despesas](https://www.youtube.com/watch?v=eZDVDXqQ9pQ&list=PLJzXANuGu1WSwdxy3bAw47UTyhX_i4jja) - [Baixar App](https://www.udemy.com/course/powerapps-reembolsodespesas/learn/lecture/25179534#overview) <br>
 [Criando App do zero pelo Power Apps - Cadastro, Controle e Inspeção de Extintores](https://www.youtube.com/watch?v=RmrBp_GLVlI) <br>
 [Gerenciando Apontamento de Horas em Projetos com SharePoint](https://www.youtube.com/watch?v=59tuesaCChM&list=PLVyh_84W4HDbaCOwbk9Ntfap1hWPXl-C_&index=1) <br>
