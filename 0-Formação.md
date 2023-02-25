@@ -47,3 +47,5 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [Restaurar um aplicativo de tela para uma versão anterior](https://learn.microsoft.com/pt-br/power-apps/maker/canvas-apps/restore-an-app) <br>
 [Power-Apps: como criar um popup de confirmação antes de deletar um registro?](https://www.youtube.com/watch?v=7LRekHRYlhU) - [[TOP]]
 [POWER APPS - FILTRANDO CONTEÚDO DA GALERIA](https://www.youtube.com/watch?v=OZRLNJx8dhw) <br>
+[LABORATÓRIO LOW-CODE | MÁSCARA DE TEXTO PARA CPF/CNPJ E OUTROS | POWER APPS](https://www.youtube.com/watch?v=dq_vySp_RNQ) <br>
+[VALIDAÇÃO 2.0! COMO BLOQUEAR CARACTER ESPECIAL NO POWER APPS COM COLEÇÃO E FORALL, Char e Sequence](https://www.youtube.com/watch?v=TFcrf8b4UQM) <br>
