@@ -18,6 +18,7 @@ _Testes_
 
 [PL-900 | Microsoft Power Platform Fundamentals Certification | Questions](https://www.youtube.com/watch?v=obLTYS443SE&list=PLQ2ktTy9rkliMcsm_ItoNQFLxiEnBOUdo) - Teste 05 - ... <br>
 [Microsoft Power Platform Fundamentals [Exam PL-900] Full Course](https://www.youtube.com/watch?v=lpsre6vWzCc) <br>
+[Teste pratico oficial Microsoft](https://learn.microsoft.com/en-us/certifications/exams/pl-900/practice/assessment?assessment-type=practice&assessmentId=34) <br>
 
 [[ Seguir para certificação PL-900 ]]
 
