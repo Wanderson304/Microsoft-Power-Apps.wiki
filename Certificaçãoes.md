@@ -10,6 +10,7 @@ _Cursos_
 [Certificação em Low-code e BI? Gratuita? Conhecendo o exame PL-900!](https://www.youtube.com/watch?v=-fgbkgMOmwk) - OK <br>
 [COMO TIRAR CERTIFICAÇÃO POWER PLATFORM GRATUITA: DESAFIO DOS 10 DIAS | PL-900 | POWER BI, POWER APPS](https://www.youtube.com/watch?v=GjSIJCDWmJk) - OK <br>
 [Exam PL-900](https://www.youtube.com/watch?v=WTuQ0ecpU7c&list=PLiwjOtI_zamO00oSm4yZZk6Xlle9V238O) - OK <br>
+[Virtual Training Day : Microsoft Power Platform Fundamentals (PL-900)](https://www.youtube.com/watch?v=Y5Mix1XZ2G0) <br>
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/)  - OK <br> 
 [Rascunhos de leitura](https://onedrive.live.com/redir?resid=13191852B9D781BB%212835&page=Edit&wd=target%28Quick%20Notes.one%7Cdd91010b-9dda-4be6-99f7-5f4b0554a0d5%2FP%C3%A1gina%20sem%20T%C3%ADtulo%7Cf0ec11e5-1598-4678-8242-448d4f424433%2F%29&wdorigin=NavigationUrl) <br>
