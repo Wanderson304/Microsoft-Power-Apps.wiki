@@ -13,6 +13,7 @@ _Cursos_
 [pl-900 microsoft power platform virtual training day : fundamentals](https://www.youtube.com/watch?v=fPGHwZecqkU&t=19s) <br>
 [Virtual Training Day : Microsoft Power Platform Fundamentals (PL-900)](https://www.youtube.com/watch?v=Y5Mix1XZ2G0) <br>
 [Exam MB-910: Microsoft Dynamics 365 Fundamentals (CRM)](https://learn.microsoft.com/en-us/certifications/exams/mb-910) - [[Dominar]] <br>
+[Faça os cursos dessa trilha](https://github.com/Wanderson304/Microsoft-Power-Apps/wiki/Dataverse) <br>
 [Dataverse](https://learn.microsoft.com/en-us/power-platform-release-plan/2022wave1/data-platform/) <br>
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/)  - OK <br> 
