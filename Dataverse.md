@@ -19,5 +19,8 @@
 
 [Tabelas complexas e licenciamento](https://learn.microsoft.com/pt-br/power-apps/maker/data-platform/data-platform-complex-entities) <br>
 [Tabelas restritas que exigem licenças do Dynamics 365](https://learn.microsoft.com/pt-br/power-apps/maker/data-platform/data-platform-restricted-entities) <br>
-[]() <br>
+
+**Modelagem**
+
+[????]() <br> 
 
