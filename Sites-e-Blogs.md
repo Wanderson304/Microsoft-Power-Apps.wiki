@@ -10,3 +10,4 @@
 [Rudimar - Power Apps](https://www.youtube.com/@RudimarPowerApps/playlists) <br>
 [Camaro Apps](https://www.youtube.com/@camaroapps) <br>
 [Matthew Devaney](https://www.matthewdevaney.com/) - Site - Ensina muito sobre função
+[Power Apps Guide](http://powerappsguide.com/) <br>
