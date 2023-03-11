@@ -18,5 +18,14 @@
 [Top 10 Power Apps Examples (Showcase)](https://www.youtube.com/watch?v=86cFk_k-YJo) <br>
 [Microsoft PowerApps Video 5 - EXEMPLO DE UMA SOLUÇÃO IMPLANTADA](https://www.youtube.com/watch?v=rxyJ9rIkFNI) <br>
 
+**Autorização**
+
 [Controlar Permissões e Funcionalidades de Apps - Daniel Petrin - Global Power Platform Bootcamp 2022](https://www.youtube.com/watch?v=BHONQGtI99s) <br>
 
+**Autorização**
+
+[????]() <br>
+
+*Designer**
+
+[How to use PowerApps notify function?](https://devoworx.net/powerapps-notify-function/) <br>
