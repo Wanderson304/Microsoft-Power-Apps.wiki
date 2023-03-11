@@ -1,5 +1,7 @@
 **Sites e Blogs**
 
+[Comunidade PowerApps](https://powerusers.microsoft.com/t5/Power-Apps-Community/ct-p/PowerApps1) <br>
+
 [Power Apps na Prática - Danilo Ciciliotti](https://www.youtube.com/@PowerAppsnaPratica) - Canal YouTube <br>
 [Allisson Scalco](https://www.youtube.com/@AllissonScalco/playlists) - Canal YouTube <br>
 [RezaDorrani](https://www.youtube.com/@RezaDorrani/playlists) - Canal YouTube<br>
