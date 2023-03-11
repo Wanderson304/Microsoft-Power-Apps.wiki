@@ -9,5 +9,6 @@
 [Ronan Vico](https://www.youtube.com/@RonanVico) - Canal YouTube <br>
 [Rudimar - Power Apps](https://www.youtube.com/@RudimarPowerApps/playlists) <br>
 [Camaro Apps](https://www.youtube.com/@camaroapps) <br>
-[Matthew Devaney](https://www.matthewdevaney.com/) - Site - Ensina muito sobre função
+[Matthew Devaney](https://www.matthewdevaney.com/) - Site - Ensina muito sobre função <br>
 [Power Apps Guide](http://powerappsguide.com/) <br>
+[Power Platform Geeks](https://devoworx.net/) - [[Top, vários macetes]] <br>
