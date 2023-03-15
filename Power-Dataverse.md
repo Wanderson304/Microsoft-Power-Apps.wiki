@@ -10,6 +10,8 @@
 [Criar relacionamentos, regras de negócios, cálculos e valores acumulados no Dataverse](https://learn.microsoft.com/pt-br/training/paths/create-relationships-common-data-service/) <br>
 [Integrar à Microsoft Power Platform e ao Dataverse](https://learn.microsoft.com/pt-br/training/paths/integrate-power-platform/) <br>
 
+[[ Seguir para o próximo tópico da certificação PL-900 ]] <br>
+
 [[ LIVE ] Quais as principais diferenças entre SharePoint x Dataverse?](https://www.youtube.com/watch?v=4kOITorpFZA) <br>
 [Gerenciar tabelas no Dataverse](https://learn.microsoft.com/pt-br/training/modules/create-manage-entities/) <br>
 [Criar e gerenciar colunas em uma tabela no Dataverse](https://learn.microsoft.com/pt-br/training/modules/create-manage-fields-within-entity/) <br>
