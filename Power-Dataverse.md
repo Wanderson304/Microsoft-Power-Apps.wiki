@@ -3,7 +3,7 @@
 [Doc Datavere](https://learn.microsoft.com/pt-br/power-apps/maker/data-platform/data-platform-intro) <br> 
 [Doc Common Data Model (CDM)](https://learn.microsoft.com/pt-br/business-applications-release-notes/april19/cdm-data-integration/common-data-model-cdm) <br>
 
-[Dataverse I](https://www.youtube.com/watch?v=1jya6Frmlx4&list=PLmOO8X35BgB3Z71XacWdgKKQW76U_7KFO) - Aula 07 - 00:25:00 <br>
+[Dataverse I](https://www.youtube.com/watch?v=1jya6Frmlx4&list=PLmOO8X35BgB3Z71XacWdgKKQW76U_7KFO) - Aula 08 - 00:00:00 <br>
 [Introdução ao Dataverse](https://learn.microsoft.com/pt-br/training/modules/introduction-common-data-service/) <br>
 [Introdução ao uso do Dataverse](https://learn.microsoft.com/pt-br/training/paths/get-started-cds/) <b>
 [Gerenciar permissões e administração para o Dataverse](https://learn.microsoft.com/pt-br/training/paths/manage-permissions-administration-common-data-service/) <br>
