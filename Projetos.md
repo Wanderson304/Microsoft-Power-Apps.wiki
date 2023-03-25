@@ -9,6 +9,7 @@
 [Aplicativo Reembolso de Despesas](https://www.youtube.com/watch?v=eZDVDXqQ9pQ&list=PLJzXANuGu1WSwdxy3bAw47UTyhX_i4jja) - [Baixar App](https://www.udemy.com/course/powerapps-reembolsodespesas/learn/lecture/25179534#overview) <br>
 [Criando App do zero pelo Power Apps - Cadastro, Controle e Inspeção de Extintores](https://www.youtube.com/watch?v=RmrBp_GLVlI) <br>
 [Gerenciando Apontamento de Horas em Projetos com SharePoint](https://www.youtube.com/watch?v=59tuesaCChM&list=PLVyh_84W4HDbaCOwbk9Ntfap1hWPXl-C_&index=1) <br>
+[Power Apps - Explicação de Desenvolvimento do Aplicativo ESTOQUE DE OBRA](https://www.youtube.com/watch?v=GKmY37chMwA) <br>
 
 [App DO ZERO no Power Apps - Academia](https://www.youtube.com/watch?v=WriWwx9zwpk) <br>
 [Aplicativo COMPLETO para Reembolso com Anexos - Passo a Passo no Microsoft Power Apps](https://www.youtube.com/watch?v=Dro3Kq9tCkM) <br>
