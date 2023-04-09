@@ -11,7 +11,14 @@ _Cursos_
 [COMO TIRAR CERTIFICAÇÃO POWER PLATFORM GRATUITA: DESAFIO DOS 10 DIAS | PL-900 | POWER BI, POWER APPS](https://www.youtube.com/watch?v=GjSIJCDWmJk) - OK <br>
 [Exam PL-900](https://www.youtube.com/watch?v=WTuQ0ecpU7c&list=PLiwjOtI_zamO00oSm4yZZk6Xlle9V238O) - OK <br>
 [Virtual Training Day : Microsoft Power Platform Fundamentals (PL-900)](https://www.youtube.com/watch?v=Y5Mix1XZ2G0&t=3603s) - OK <br>
-[Exam MB-910: Microsoft Dynamics 365 Fundamentals (CRM)](https://learn.microsoft.com/en-us/certifications/exams/mb-910) - [[Dominar]] - ...<br>
+[Exam MB-910: Microsoft Dynamics 365 Fundamentals (CRM)](https://learn.microsoft.com/en-us/certifications/exams/mb-910) - [[Dominar]] - Siga o reoteiro abaico: <br>
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
+
 [Dataverse](https://learn.microsoft.com/en-us/power-platform-release-plan/2022wave1/data-platform/) [[Dominar]] <br> <br>
 [Exame PL-300: Analista de Dados do Microsoft Power BI](https://learn.microsoft.com/pt-br/certifications/exams/pl-300/) - [[ Realizar o roteiro de aprendizagem ]]<br>
 
