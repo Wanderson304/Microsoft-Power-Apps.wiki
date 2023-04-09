@@ -15,7 +15,11 @@ _Cursos_
 
 [Roteiro](https://learn.microsoft.com/en-us/certifications/exams/mb-910) <br>
 
-[01 - Explore the core capabilities of Microsoft Dynamics 365 customer engagement apps](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-of-microsoft-dynamics-365-marketing/) - ... <br>
+[01 - Explore the core capabilities of Microsoft Dynamics 365 customer engagement apps](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-of-microsoft-dynamics-365-marketing/):<br>
+
+**Explorar o Marketing do Dynamics 365** - [Parei Aqui](https://learn.microsoft.com/en-us/training/modules/explore-dynamics-365-marketing/3-explore-dynamics-365-marketing-business-scenario) <br>
+**Descrever os aplicativos do Dynamics 365 Marketing** <br>
+
 [02 - Explore the fundamentals of Dynamics 365 Marketing](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-of-microsoft-dynamics-365-marketing/) <br>
 [03 - Explore the fundamentals of Microsoft Dynamics 365 Sales](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-of-microsoft-dynamics-365-sales/) <br>
 [04 - Explore the fundamentals of Microsoft Dynamics 365 Customer Service](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-microsoft-dynamics-365-customer-service/) <br>
