@@ -17,7 +17,7 @@ _Cursos_
 
 [01 - Explore the core capabilities of Microsoft Dynamics 365 customer engagement apps](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-of-microsoft-dynamics-365-marketing/):<br>
 
-**Explorar o Marketing do Dynamics 365** - [Parei Aqui](https://learn.microsoft.com/en-us/training/modules/explore-dynamics-365-marketing/3-explore-dynamics-365-marketing-business-scenario) <br>
+**Explorar o Marketing do Dynamics 365** - [Parei Aqui](https://learn.microsoft.com/en-us/training/modules/explore-dynamics-365-marketing/7-describe-lead-generation-qualification) <br>
 **Descrever os aplicativos do Dynamics 365 Marketing** <br>
 
 [02 - Explore the fundamentals of Dynamics 365 Marketing](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-of-microsoft-dynamics-365-marketing/) <br>
