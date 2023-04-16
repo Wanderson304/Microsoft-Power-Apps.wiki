@@ -27,7 +27,7 @@ _Cursos_
 
 
 
-[Dataverse](https://learn.microsoft.com/en-us/power-platform-release-plan/2022wave1/data-platform/) [[Dominar]] <br> <br>
+[Dataverse](https://learn.microsoft.com/en-us/power-platform-release-plan/2022wave1/data-platform/)  - OK  <br>
 [Exame PL-300: Analista de Dados do Microsoft Power BI](https://learn.microsoft.com/pt-br/certifications/exams/pl-300/) - [[ Realizar o roteiro de aprendizagem ]]<br>
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/)  - OK <br> 
