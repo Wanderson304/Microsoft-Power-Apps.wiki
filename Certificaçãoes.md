@@ -28,9 +28,9 @@ _Cursos_
 
 
 [Dataverse](https://learn.microsoft.com/en-us/power-platform-release-plan/2022wave1/data-platform/)  - OK  <br>
-[Exame PL-300: Analista de Dados do Microsoft Power BI](https://learn.microsoft.com/pt-br/certifications/exams/pl-300/) - ... <br>
+[Exame PL-300: Analista de Dados do Microsoft Power BI](https://learn.microsoft.com/pt-br/certifications/exams/pl-300/) - OK <br>
 
-[Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
+[Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) - ... <br> 
 [Rascunhos de leitura](https://onedrive.live.com/redir?resid=13191852B9D781BB%212835&page=Edit&wd=target%28Quick%20Notes.one%7Cdd91010b-9dda-4be6-99f7-5f4b0554a0d5%2FP%C3%A1gina%20sem%20T%C3%ADtulo%7Cf0ec11e5-1598-4678-8242-448d4f424433%2F%29&wdorigin=NavigationUrl) <br>
 
 _Testes_
