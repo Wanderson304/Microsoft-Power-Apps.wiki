@@ -1,5 +1,6 @@
 **Formação**
 
+[doc Power Platform admin documentation](https://learn.microsoft.com/en-us/power-platform/admin/) <br>
 [Doc Power Platform doc geral](https://learn.microsoft.com/en-us/power-platform/) <br>
 [Doc Power Platform doc direta do Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/) <br>
 [Doc Power Apps limitações e problemas conhecidos](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-apps/connections/best-practices-when-updating-a-flow) <br>
