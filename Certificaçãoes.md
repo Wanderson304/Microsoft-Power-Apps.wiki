@@ -41,6 +41,14 @@ _Testes_
 
 [[ Seguir para certificação PL-900 ]]
 
+**PL-500**
+
+[Detalhe do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations)<br>
+[Orientações sobre a certificação]()<br>
+
+[Leitura padrão I](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations) <br>
+[Leitura padrão II](https://learn.microsoft.com/pt-br/training/paths/work-automation-flow/) <br>
+
 **PL-200**
 
 [Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
