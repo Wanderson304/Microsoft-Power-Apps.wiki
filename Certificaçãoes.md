@@ -2,7 +2,9 @@
 
 **Certificação**
 
-**PL-900**
+**PL-900** <br>
+
+**Microsoft Power Platform Fundamentals Certification**
 
 _Cursos_
 
@@ -25,8 +27,6 @@ _Cursos_
 [04 - Explore the fundamentals of Microsoft Dynamics 365 Customer Service](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-microsoft-dynamics-365-customer-service/) <br>
 [05 - Explore the fundamentals of Microsoft Dynamics 365 Field Service](https://learn.microsoft.com/en-us/training/paths/learn-fundamentals-of-microsoft-dynamics-365-field-service/) <br>
 
-
-
 [Dataverse](https://learn.microsoft.com/en-us/power-platform-release-plan/2022wave1/data-platform/)  - OK  <br>
 [Exame PL-300: Analista de Dados do Microsoft Power BI](https://learn.microsoft.com/pt-br/certifications/exams/pl-300/) - OK <br>
 
@@ -41,7 +41,9 @@ _Testes_
 
 [[ Seguir para certificação PL-900 ]]
 
-**PL-500**
+**PL-500** <br>
+
+**Microsoft Certified: Power Automate RPA Developer Associate**
 
 [Detalhe do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations)<br>
 [Orientações sobre a certificação]()<br>
@@ -50,6 +52,8 @@ _Testes_
 [Leitura padrão II](https://learn.microsoft.com/pt-br/training/paths/work-automation-flow/) <br>
 
 **PL-200**
+
+ **Microsoft Power Platform Functional Consultant**
 
 [Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
 [Orientações sobre a certificação](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4CcQL) <br>
@@ -71,6 +75,8 @@ _Testes_
 [Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA&t=13s) <br>
 
 [[ Seguir para certificação PL-200]]
+
+======================================================================== <br>
 
 **PL-100**
 
