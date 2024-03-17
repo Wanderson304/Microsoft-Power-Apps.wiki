@@ -2,6 +2,7 @@
 
 [Criando um aplicativo do zero no Power Apps](https://www.youtube.com/watch?v=e7zYg8Oiw6w&list=PLDUa2NNytcFItJtegxdUzC1wN1LSP6Ajv) - OK <br>
 [Aplicativo de Restaurante com Power Apps](https://www.youtube.com/watch?v=TbwEyEIr4ms&list=PLxjKFMYkZ9OdXiNeWIrw5vSbiSMpSxuLu) - OK <br>
+[Meu primeiro App](https://www.youtube.com/watch?v=GEUiblZTOUA&list=PLg-7uP0hrALnvFgu4TbPkOWuHuBls0er1) <br>
 [COMO CRIAR UM APLICATIVO DE AGENDAMENTOS NO POWER APPS CANVAS PASSO A PASSO GUIA COMPLETO](https://www.youtube.com/watch?v=zNiL6K9CaYs) - ...  <br>
 
 [Construindo um App financeiro com Power Apps](https://www.youtube.com/watch?v=joeU-rZyrPA) - [[Ensina a criar conta de Desenvolvedor]]<br>
