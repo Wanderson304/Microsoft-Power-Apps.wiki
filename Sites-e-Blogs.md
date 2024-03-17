@@ -5,6 +5,7 @@
 [Power Apps na Prática - Danilo Ciciliotti](https://www.youtube.com/@PowerAppsnaPratica) - Canal YouTube <br>
 [Allisson Scalco](https://www.youtube.com/@AllissonScalco/playlists) - Canal YouTube <br>
 [RezaDorrani](https://www.youtube.com/@RezaDorrani/playlists) - Canal YouTube<br>
+[Daniel Petrin](https://www.youtube.com/@mundopower/playlists) <br>
 [Eduardo Amaral - Power Apps - Power Automate](https://www.youtube.com/@EduardoAmaralPowerApps) - Canal YouTube <br> 
 [Ronan Vico](https://www.youtube.com/@RonanVico) - Canal YouTube <br>
 [Rudimar - Power Apps](https://www.youtube.com/@RudimarPowerApps/playlists) <br>
