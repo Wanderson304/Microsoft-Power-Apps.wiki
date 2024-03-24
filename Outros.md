@@ -11,6 +11,7 @@
 [Flow Approvals Cookbook](https://www.youtube.com/playlist?list=PLTyFh-qDKAiFUGTtwSwFT79Y7_jq_Aipe) <br>
 [Cadastrar, Editar, Atualizar Aplicativo no Power Apps do Zero | Unico Form para Cadastro e Atualizar](https://www.youtube.com/watch?v=YY0zkdfkltc) <br>
 
+[POWER APPS: IMPLEMENTANDO CONTROLES DE NAVEGAÇÃO NO SEU APP](https://www.youtube.com/watch?v=G9Gw5UXzjhE) <br>
 [Como Criar uma Mascara em seu formulário no PowerApps. (1/3)](https://www.linkedin.com/pulse/como-criar-uma-mascara-em-seu-formul%25C3%25A1rio-powerapps-luiz-mazorovicz/?trackingId=%2FexAWGWBRX2Lbr%2FRImuhMg%3D%3D) <br>
 [Como Criar uma Máscara em seu formulário no PowerApps. (2/3)](https://www.linkedin.com/pulse/como-criar-uma-mascara-em-seu-formul%25C3%25A1rio-powerapps-23-pablo/?published=t) <br>
 [Como Criar uma Máscara em seu formulário no PowerApps. (Configuração 3/3)](https://www.linkedin.com/pulse/como-criar-uma-m%25C3%25A1scara-em-seu-formul%25C3%25A1rio-powerapps-33-pablo/?trackingId=Lu3pM%2FX9RCarzZXljmCX2A%3D%3D) <br>
