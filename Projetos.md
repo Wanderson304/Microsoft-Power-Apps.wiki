@@ -6,7 +6,7 @@
 [Power Apps - Aplicativo Base Projetos](https://www.youtube.com/watch?v=x4yhnaqUQ9s&list=PLg-7uP0hrALk5tljYKQ-7c4mrmsXolbLQ&index=7) <br>
 [COMO CRIAR UM APLICATIVO DE AGENDAMENTOS NO POWER APPS CANVAS PASSO A PASSO GUIA COMPLETO](https://www.youtube.com/watch?v=zNiL6K9CaYs) <br>
 [COMO CRIAR UMA TELA DE LOGIN NO POWER APPS - MÉTODO SIMPLES E QUE FUNCIONA](https://www.youtube.com/watch?v=95exE9koNiw) <br>
-[App de Controle de Estoque no Power Apps [Começando do Zero](https://www.youtube.com/watch?v=QpK5pxYAXXE&t=13s) <br>
+[App de Controle de Estoque no Power Apps [Começando do Zero]](https://www.youtube.com/watch?v=QpK5pxYAXXE&t=13s) <br>
 [Criando App do zero pelo Power Apps - Cadastro, Controle e Inspeção de Extintores](https://www.youtube.com/watch?v=RmrBp_GLVlI) <br>
 
 [Construindo um App financeiro com Power Apps](https://www.youtube.com/watch?v=joeU-rZyrPA) - [[Ensina a criar conta de Desenvolvedor]]<br>
