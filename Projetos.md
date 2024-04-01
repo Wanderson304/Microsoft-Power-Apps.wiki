@@ -8,6 +8,7 @@
 [COMO CRIAR UMA TELA DE LOGIN NO POWER APPS - MÉTODO SIMPLES E QUE FUNCIONA](https://www.youtube.com/watch?v=95exE9koNiw) <br>
 [App de Controle de Estoque no Power Apps [Começando do Zero]](https://www.youtube.com/watch?v=QpK5pxYAXXE&t=13s) <br>
 [Criando App do zero pelo Power Apps - Cadastro, Controle e Inspeção de Extintores](https://www.youtube.com/watch?v=RmrBp_GLVlI) <br>
+[Como enviar parabéns para aniversariante do dia diariamente e automático com Power Automate](https://www.youtube.com/watch?v=BLN-DM1rLHw) <br>
 
 [Construindo um App financeiro com Power Apps](https://www.youtube.com/watch?v=joeU-rZyrPA) - [[Ensina a criar conta de Desenvolvedor]]<br>
 [Aplicativo minhas despesas](https://www.youtube.com/watch?v=9C5925WfPKA) <br>
