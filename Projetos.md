@@ -23,3 +23,4 @@
 [Fluxo de férias](https://www.youtube.com/watch?v=coRyUYnbRAI) <br>
 [Construindo um aplicativo completo em Microsoft Power Apps para um time de futebol](https://www.youtube.com/watch?v=WyLXjlposGQ) <br>
 [Aplicativo COMPLETO com Detecção Automática de Objetos - Passo a Passo no Microsoft Power Apps ](https://www.youtube.com/watch?v=jdx3Bq0TSA8) <br>
+[How to Set Up Your Own Help Desk App with Power Apps](https://www.youtube.com/watch?v=9DTbRnwxnWw) <br>
