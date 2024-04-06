@@ -6,6 +6,8 @@
 [Allisson Scalco](https://www.youtube.com/@AllissonScalco/playlists) - Canal YouTube <br>
 [RezaDorrani](https://www.youtube.com/@RezaDorrani/playlists) - Canal YouTube<br>
 [PowerApps Tutorial](https://www.youtube.com/@PowerAppsTutorial) - Canal YouTube<br>
+[toluvictor](https://www.youtube.com/@toluvictor) - Desingner Modernos<br>
+
 [Daniel Petrin](https://www.youtube.com/@mundopower/playlists) <br>
 [Eduardo Amaral - Power Apps - Power Automate](https://www.youtube.com/@EduardoAmaralPowerApps) - Canal YouTube <br> 
 [Ronan Vico](https://www.youtube.com/@RonanVico) - Canal YouTube <br>
