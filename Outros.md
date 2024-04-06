@@ -5,6 +5,10 @@
 [Aplicativo controlado por modelo - Dynamics 365](https://www.udemy.com/course/aplicativo-controlado-por-modelo-dynamics-365/) <br>
 [Power Apps - Boas práticas e performance](https://www.youtube.com/watch?v=kY4SyVgA4fQ&list=PLiwjOtI_zamOFjNWT2xYrijCoXTivaZex&index=4) <br>
 
+**CRUDE**
+
+[Power Apps: Edit Users Screen](https://www.youtube.com/watch?v=-OZ-ys2pw0Y) <br>
+
 **Dicas e Ideias**
 
 [Como compartilhar um site do Sharepoint ou compartilhar app do Power Apps com pessoas externas](https://www.youtube.com/watch?v=AScfqQLxBLU) <br>
@@ -27,10 +31,8 @@
 
 [Controlar Permissões e Funcionalidades de Apps - Daniel Petrin - Global Power Platform Bootcamp 2022](https://www.youtube.com/watch?v=BHONQGtI99s) <br>
 
-**Autorização**
-
-[????]() <br>
-
 *Designer**
 
 [How to use PowerApps notify function?](https://devoworx.net/powerapps-notify-function/) <br>
+[Power Apps Login Screen](https://www.youtube.com/watch?v=qqkZoiC2JLo) <br>
+
