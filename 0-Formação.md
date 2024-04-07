@@ -53,3 +53,8 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [PL-200: Consultor Funcional do Microsoft Power Platform](https://learn.microsoft.com/pt-br/credentials/certifications/exams/pl-200/) <br>
 [Curso Power Platform completo e gratuito com certificado- O que é Power Platform?](https://www.youtube.com/watch?v=rzGvTW1qpf0) <br>
 [Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA) <br>
+
+**Power Automate RPA Developer Associate**
+
+[Power Automate RPA Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/power-automate-rpa-developer-associate/?practice-assessment-type=certification) <br>
+[Renove sua Certificação Microsoft gratuitamente](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/renew/) <br>
