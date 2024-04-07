@@ -47,3 +47,9 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [POWER APPS - FILTRANDO CONTEÚDO DA GALERIA](https://www.youtube.com/watch?v=OZRLNJx8dhw) <br>
 [LABORATÓRIO LOW-CODE | MÁSCARA DE TEXTO PARA CPF/CNPJ E OUTROS | POWER APPS](https://www.youtube.com/watch?v=dq_vySp_RNQ) <br>
 [VALIDAÇÃO 2.0! COMO BLOQUEAR CARACTER ESPECIAL NO POWER APPS COM COLEÇÃO E FORALL, Char e Sequence](https://www.youtube.com/watch?v=TFcrf8b4UQM) <br>
+
+**Consultor Funcional do Microsoft Power Platform**
+
+[PL-200: Consultor Funcional do Microsoft Power Platform](https://learn.microsoft.com/pt-br/credentials/certifications/exams/pl-200/) <br>
+[Curso Power Platform completo e gratuito com certificado- O que é Power Platform?](https://www.youtube.com/watch?v=rzGvTW1qpf0) <br>
+[Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA) <br>
