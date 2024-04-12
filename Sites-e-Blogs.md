@@ -5,7 +5,7 @@
 [Power Apps na Prática - Danilo Ciciliotti](https://www.youtube.com/@PowerAppsnaPratica) - Canal YouTube <br>
 [Allisson Scalco](https://www.youtube.com/@AllissonScalco/playlists) - Canal YouTube <br>
 [RezaDorrani](https://www.youtube.com/@RezaDorrani/playlists) - Canal YouTube<br>
-[PowerApps Tutorial](https://www.youtube.com/@PowerAppsTutorial) - Canal YouTube<br>
+[Power Apps Tutorial](https://www.youtube.com/@PowerAppsTutorial/playlists) - [[Top, projetos complexos]]<br>
 [toluvictor](https://www.youtube.com/@toluvictor) - Desingner Modernos<br>
 
 [Daniel Petrin](https://www.youtube.com/@mundopower/playlists) <br>
@@ -16,4 +16,3 @@
 [Matthew Devaney](https://www.matthewdevaney.com/) - Site - Ensina muito sobre função <br>
 [Power Apps Guide](http://powerappsguide.com/) <br>
 [Power Platform Geeks](https://devoworx.net/) - [[Top, vários macetes]] <br>
-[Power Apps Tutorial](https://www.youtube.com/@PowerAppsTutorial/playlists) - [[Top, projetos complexos]]<br>
