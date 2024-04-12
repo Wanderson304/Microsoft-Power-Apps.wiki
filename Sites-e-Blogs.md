@@ -16,3 +16,4 @@
 [Matthew Devaney](https://www.matthewdevaney.com/) - Site - Ensina muito sobre função <br>
 [Power Apps Guide](http://powerappsguide.com/) <br>
 [Power Platform Geeks](https://devoworx.net/) - [[Top, vários macetes]] <br>
+[Power Apps Tutorial](https://www.youtube.com/@PowerAppsTutorial/playlists) - [[Top, projetos complexos]]<br>
