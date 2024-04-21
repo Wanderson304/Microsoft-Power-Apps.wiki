@@ -10,6 +10,7 @@
 [Criando App do zero pelo Power Apps - Cadastro, Controle e Inspeção de Extintores](https://www.youtube.com/watch?v=RmrBp_GLVlI) <br>
 [Como enviar parabéns para aniversariante do dia diariamente e automático com Power Automate](https://www.youtube.com/watch?v=BLN-DM1rLHw) <br>
 [[POWER APPS ] - Aplicativo de Agendamento](https://www.youtube.com/watch?v=thjOohqwzOI) <br>
+[MeQuest Power Platform || System of Help Desk](https://www.youtube.com/watch?v=4BjOJCHyd-Q&list=PLgLeqL4yoV6xIrsVncvugcOuIgphea-0e&index=1) <br>
 
 [Construindo um App financeiro com Power Apps](https://www.youtube.com/watch?v=joeU-rZyrPA) - [[Ensina a criar conta de Desenvolvedor]]<br>
 [Aplicativo minhas despesas](https://www.youtube.com/watch?v=9C5925WfPKA) <br>
