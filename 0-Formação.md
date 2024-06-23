@@ -1,7 +1,7 @@
 **Formação**
 
 Associado a [Linguagem](https://github.com/Wanderson304/Microsoft-Power-Fx/wiki/0-Forma%C3%A7%C3%A3o) <br>
-Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
+Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) <br>
 
 [Doc Power Platform admin documentation](https://learn.microsoft.com/en-us/power-platform/admin/) <br>
 [Doc Power Platform doc direta do Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/) <br>
@@ -23,6 +23,8 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [Power Apps - Curso e Projeto de HelpDesk](https://www.youtube.com/watch?v=re6cDxjKh-8&list=PLXPHi4w15u6ePTkom_JFuM5hkKpsmCXg7) <br>
 [POWER APPS CURSO COMPLETO](https://www.youtube.com/watch?v=8QhIGgrCQ9w&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5) <br>
 [Curso Power Apps](https://www.powerappscurso.com.br/) <br>
+
+Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
 
 [[ Siga para o exame PL-900 ...]] <br>
 
