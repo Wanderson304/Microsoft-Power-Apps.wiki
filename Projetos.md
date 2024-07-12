@@ -3,7 +3,7 @@
 [Criando um aplicativo do zero no Power Apps](https://www.youtube.com/watch?v=e7zYg8Oiw6w&list=PLDUa2NNytcFItJtegxdUzC1wN1LSP6Ajv) - OK <br>
 [Aplicativo de Restaurante com Power Apps](https://www.youtube.com/watch?v=TbwEyEIr4ms&list=PLxjKFMYkZ9OdXiNeWIrw5vSbiSMpSxuLu) - OK <br>
 [Meu primeiro App - CRUD](https://www.youtube.com/watch?v=GEUiblZTOUA&list=PLg-7uP0hrALnvFgu4TbPkOWuHuBls0er1) - [[TOP]] - OK <br>
-[Power Apps - Aplicativo Base Projetos](https://www.youtube.com/watch?v=x4yhnaqUQ9s&list=PLg-7uP0hrALk5tljYKQ-7c4mrmsXolbLQ&index=7) - Aula 06 - 08:30 <br>
+[Power Apps - Aplicativo Base Projetos](https://www.youtube.com/watch?v=x4yhnaqUQ9s&list=PLg-7uP0hrALk5tljYKQ-7c4mrmsXolbLQ&index=7) - Aula 07 - 02:15 <br>
 [App controle de estoque - Obras](https://www.youtube.com/@mundopower/search?query=rela) <br>
 [Power Apps - LIVE - Desenvolvimento do Aplicativo HELP DESK](https://www.youtube.com/watch?v=hujDFs4jHGY) <br>
 
