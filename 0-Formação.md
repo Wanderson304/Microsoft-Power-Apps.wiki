@@ -64,3 +64,8 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 
 [Power Automate RPA Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/power-automate-rpa-developer-associate/?practice-assessment-type=certification) <br>
 [Renove sua Certificação Microsoft gratuitamente](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/renew/) <br>
+
+**Formação profissional**
+
+[Formação Mundo Power](https://mundopower.com.br/#price) - [[Cursos tops]] <br>
+
