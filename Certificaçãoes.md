@@ -51,11 +51,11 @@ _Testes_
 [Leitura padrão I](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations) <br>
 [Leitura padrão II](https://learn.microsoft.com/pt-br/training/paths/work-automation-flow/) <br>
 
-**PL-200**
+**Power Platform Developer Associate**
 
  **Microsoft Power Platform Functional Consultant**
 
-[Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
+[Detalhes do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/power-platform-developer-associate/?source=recommendations&practice-assessment-type=certification) <br>
 [Orientações sobre a certificação](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4CcQL) <br>
 
 _Cursos_
@@ -81,7 +81,7 @@ _Testes_
 **PL-100**
 
 [Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/pl-100) <br>
-[Orientações sobre a certificação](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4CcQL) <br>
+[Orientações sobre a certificação](https://learn.microsoft.com/pt-br/training/courses/pl-400t00) <br>
 
 _Cursos_
 
