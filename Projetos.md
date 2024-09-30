@@ -4,7 +4,7 @@
 [Aplicativo de Restaurante com Power Apps](https://www.youtube.com/watch?v=TbwEyEIr4ms&list=PLxjKFMYkZ9OdXiNeWIrw5vSbiSMpSxuLu) - OK <br>
 [Meu primeiro App - CRUD](https://www.youtube.com/watch?v=GEUiblZTOUA&list=PLg-7uP0hrALnvFgu4TbPkOWuHuBls0er1) - [[TOP]] - OK <br>
 [Power Apps - Aplicativo Base Projetos](https://www.youtube.com/watch?v=x4yhnaqUQ9s&list=PLg-7uP0hrALk5tljYKQ-7c4mrmsXolbLQ&index=7) - OK <br>
-[App controle de estoque - Obras](https://www.youtube.com/@mundopower/search?query=rela) <br>
+[App controle de estoque - Obras](https://www.youtube.com/watch?v=GKmY37chMwA&t=1365s) <br>
 [Power Apps - LIVE - Desenvolvimento do Aplicativo HELP DESK](https://www.youtube.com/watch?v=hujDFs4jHGY) <br>
 
 [COMO CRIAR UM APLICATIVO DE AGENDAMENTOS NO POWER APPS CANVAS PASSO A PASSO GUIA COMPLETO](https://www.youtube.com/watch?v=zNiL6K9CaYs) <br>
