@@ -3,7 +3,9 @@
 Associado a [Linguagem](https://github.com/Wanderson304/Microsoft-Power-Fx/wiki/0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) <br>
 
-[Doc Power Platform admin documentation](https://learn.microsoft.com/en-us/power-platform/admin/) <br>
+[Doc Power Platform admin documentation](https://learn.microsoft.com/en-us/power-platform/admin/) - Geral<br>
+[Doc Power Platform admin documentation](https://learn.microsoft.com/en-us/power-platform/admin/admin-documentation) - Técnica <br>
+
 [Doc Power Platform doc direta do Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/) <br>
 [Doc Power Platform doc geral](https://learn.microsoft.com/en-us/power-platform/) <br>
 
