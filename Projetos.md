@@ -8,6 +8,8 @@
 [Power Apps - LIVE - Desenvolvimento do Aplicativo HELP DESK](https://www.youtube.com/watch?v=hujDFs4jHGY) - [[Observação]]<br>
 
 [COMO CRIAR UM APLICATIVO DE AGENDAMENTOS NO POWER APPS CANVAS PASSO A PASSO GUIA COMPLETO](https://www.youtube.com/watch?v=zNiL6K9CaYs) - Aula 15:40 <br>
+[Como criar App de Cadastros de Colaboradores no Power Apps - Do zero!](https://www.youtube.com/watch?v=KgXX4MtrleU) <br>
+
 [COMO CRIAR UMA TELA DE LOGIN NO POWER APPS - MÉTODO SIMPLES E QUE FUNCIONA](https://www.youtube.com/watch?v=95exE9koNiw) <br>
 [App de Controle de Estoque no Power Apps [Começando do Zero]](https://www.youtube.com/watch?v=QpK5pxYAXXE&t=13s) <br>
 [Criando App do zero pelo Power Apps - Cadastro, Controle e Inspeção de Extintores](https://www.youtube.com/watch?v=RmrBp_GLVlI) <br>
