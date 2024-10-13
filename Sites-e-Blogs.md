@@ -9,6 +9,7 @@
 [RezaDorrani](https://www.youtube.com/@RezaDorrani/playlists) - Canal YouTube<br>
 [Power Apps Tutorial](https://www.youtube.com/@PowerAppsTutorial/playlists) - [[Top, projetos complexos]]<br>
 [toluvictor](https://www.youtube.com/@toluvictor) - Desingner Modernos<br>
+[Pedro Paulo Ferreira](https://www.youtube.com/@PedroPauloFerreira) <br>
 
 [Daniel Petrin](https://www.youtube.com/@mundopower/playlists) <br>
 [Eduardo Amaral - Power Apps - Power Automate](https://www.youtube.com/@EduardoAmaralPowerApps) - Canal YouTube <br> 
