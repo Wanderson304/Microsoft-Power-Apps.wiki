@@ -2,6 +2,7 @@
 
 [Comunidade PowerApps](https://powerusers.microsoft.com/t5/Power-Apps-Community/ct-p/PowerApps1) <br>
 [Mundo Power](https://mundopower.com.br/#price) - [[Cursos tops]] <br>
+[Power apps disruptivo](power-apps-disruptivo) - [[Cursos tops]] <br>
 
 [Power Apps na Prática - Danilo Ciciliotti](https://www.youtube.com/@PowerAppsnaPratica) - Canal YouTube <br>
 [Mundo Power](https://www.youtube.com/@mundopower) - Canal YouTube <br>
