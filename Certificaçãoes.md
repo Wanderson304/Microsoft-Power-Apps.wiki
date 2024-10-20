@@ -41,29 +41,6 @@ _Testes_
 
 [[ Seguir para certificação PL-900 ]]
 
-**PL-400**
-
-[Detalhes do Exame](https://learn.microsoft.com/en-us/certifications/exams/pl-100) <br>
-[Orientações sobre a certificação](https://learn.microsoft.com/pt-br/training/courses/pl-400t00) <br>
-
-_Cursos_
-
-[Live session on PL-100: Microsoft Power Platform App Maker](https://www.youtube.com/watch?v=S5YvDha5KxI) <br>
-[PL 100 - Power Platform App Maker Associate](https://www.youtube.com/watch?v=EG7apMyrgAg) <br>
-
-[Ultima leitura - trilha oficial Microsoft I - libera Voucher](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/3127bg3ee7z0?WT.mc_id=cloudskillschallenge_B7BFF832-B9EC-495C-8213-26471EB30B38) <br>
-[Ultima leitura - trilha oficial Microsoft II](https://learn.microsoft.com/en-us/certifications/exams/pl-100) <br>
-
-_Testes_
-
-[PL-100 Microsoft Power Platform App Maker Real Exam Questions & Answers](https://www.youtube.com/watch?v=8CigryUnQRY) <br>
-[PL-100 Certification Exam Preparation Workshop | Power Platform App Maker Associate - Fast-Track](https://www.youtube.com/watch?v=UPAP3nDQu-Q) <br>
-
-[[ Seguir para certificação PL-400 ]]
-
-
-
-
 **PL-500** <br>
 
 **Microsoft Certified: Power Automate RPA Developer Associate**
@@ -73,6 +50,8 @@ _Testes_
 
 [Leitura padrão I](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations) <br>
 [Leitura padrão II](https://learn.microsoft.com/pt-br/training/paths/work-automation-flow/) <br>
+
+PL - 200
 
 **Power Platform Developer Associate**
 
