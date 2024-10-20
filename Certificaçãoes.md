@@ -51,7 +51,7 @@ _Testes_
 [Leitura padrão I](https://learn.microsoft.com/pt-br/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations) <br>
 [Leitura padrão II](https://learn.microsoft.com/pt-br/training/paths/work-automation-flow/) <br>
 
-PL - 200
+**PL - 200**
 
 **Power Platform Developer Associate**
 
