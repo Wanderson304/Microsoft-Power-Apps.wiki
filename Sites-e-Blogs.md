@@ -1,5 +1,6 @@
 **Sites e Blogs**
 
+[Reza Dorrani](https://www.youtube.com/@RezaDorrani) - Mestre [[TOP]] <br>
 [Comunidade PowerApps](https://powerusers.microsoft.com/t5/Power-Apps-Community/ct-p/PowerApps1) <br>
 [Mundo Power](https://mundopower.com.br/#price) - [[Cursos tops]] <br>
 [Power apps disruptivo](power-apps-disruptivo) - [[Cursos tops]] <br>
