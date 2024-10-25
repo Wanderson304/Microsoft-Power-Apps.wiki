@@ -6,6 +6,7 @@
 [Power Apps - Aplicativo Base Projetos](https://www.youtube.com/watch?v=x4yhnaqUQ9s&list=PLg-7uP0hrALk5tljYKQ-7c4mrmsXolbLQ&index=7) - OK <br>
 [App controle de estoque - Obras](https://www.youtube.com/watch?v=GKmY37chMwA&t=1365s) - [[Observação]]<br>
 [Power Apps - LIVE - Desenvolvimento do Aplicativo HELP DESK](https://www.youtube.com/watch?v=hujDFs4jHGY) - [[Observação]]<br>
+[Sistema de GED](https://www.youtube.com/watch?v=ybtTI_8Ot7E) - [Compre o curso aqui](https://pay.hotmart.com/Q91208605E?off=gcu9zggq&bid=1729833855444)<br>
 
 [COMO CRIAR UM APLICATIVO DE AGENDAMENTOS NO POWER APPS CANVAS PASSO A PASSO GUIA COMPLETO](https://www.youtube.com/watch?v=zNiL6K9CaYs) - Aula 15:40 <br>
 [Como criar App de Cadastros de Colaboradores no Power Apps - Do zero!](https://www.youtube.com/watch?v=KgXX4MtrleU) <br>
