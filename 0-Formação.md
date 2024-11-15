@@ -22,9 +22,9 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [Curso Power Platform completo e gratuito com certificado- O que é Power Platform?](https://www.youtube.com/watch?v=rzGvTW1qpf0) - OK <br>
 [Power Apps - Criando um app de controle de estoque](https://www.youtube.com/watch?v=7OlPaFc2mj4&list=PLiwjOtI_zamNg7hsdbHPSZO30RNomFExy&index=3)  -  OK <br>
 
-[POWER APPS CURSO COMPLETO](https://www.youtube.com/watch?v=8QhIGgrCQ9w&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5) - [[Base]] - Aula 11 - ... <br>
-[Curso Power Apps](https://www.powerappscurso.com.br/) <br>
+[POWER APPS CURSO COMPLETO](https://www.youtube.com/watch?v=8QhIGgrCQ9w&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5) - [[Base]] - OK <br>
 [Power Apps - Vários Tutorias e Macetes](https://www.youtube.com/watch?v=re6cDxjKh-8&list=PLXPHi4w15u6ePTkom_JFuM5hkKpsmCXg7) <br>
+[Curso Power Apps](https://www.powerappscurso.com.br/) <br>
 
 Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
 
