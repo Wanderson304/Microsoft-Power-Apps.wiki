@@ -27,11 +27,11 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [Curso Power Apps I](https://www.youtube.com/watch?v=c604m702efM&list=PLtMF1yCDaJFKiPwhXECMJKeNvuDvwm5eO) <br>
 [Curso Power Apps II](https://www.powerappscurso.com.br/) <br>
 
+Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
+
 **Consultas**
 
 [Power Apps - Dicas](https://www.youtube.com/watch?v=re6cDxjKh-8&list=PLXPHi4w15u6ePTkom_JFuM5hkKpsmCXg7) - [[Vários Tutorias e Macetes]] <br>
-
-Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
 
 [[ Siga para o exame PL-900 ...]] <br>
 
