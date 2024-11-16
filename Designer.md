@@ -1,6 +1,7 @@
 **Designer**
 
 [Flaticon](https://www.flaticon.com/br/icones-animados) - Varios icones
+[Paleta de cores](https://celke.com.br/artigo/tabela-de-cores-html-nome-hexadecimal-rgb) <br>
 
 [POWER APPS - CONSTRUINDO UM MENU LATERAL](https://www.youtube.com/watch?v=qhWXN2cCocE) <br>
 [POWER APPS - CONSTRUINDO UM MENU LATERAL - 2/2](https://www.youtube.com/watch?v=eePa9t-mKa0) <br>
