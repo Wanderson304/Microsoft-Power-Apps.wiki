@@ -10,6 +10,10 @@
 [POWER APPS: COMO CRIAR UM APLICATIVO COM A FUNÇÃO DE ASSINATURA ELETRÔNICA](https://www.youtube.com/watch?v=78Vk6L_TLyQ) <br>
 [APLICATIVO PARA CONTROLE DE ESTOQUE](https://www.youtube.com/watch?v=HCb5yTwPhxo) <br>
 
+[Aplicativo PowerApps para Controle de Estoque e Movimentos de Entrada e Saída - Parte 1](https://www.youtube.com/watch?v=WI0WN61NN5Q) <br>
+[Aplicativo PowerApps para Controle de Estoque e Movimentos de Entrada e Saída - Parte 2](https://www.youtube.com/watch?v=STRP6cHY-_s) <br>
+[Aplicativo PowerApps para Controle de Estoque e Movimentos de Entrada e Saída - Parte 3](https://www.youtube.com/watch?v=vKu_STpmDII) <br>
+
 [COMO CRIAR UM APLICATIVO DE AGENDAMENTOS NO POWER APPS CANVAS PASSO A PASSO GUIA COMPLETO](https://www.youtube.com/watch?v=zNiL6K9CaYs) - Aula 15:40 <br>
 [Como criar App de Cadastros de Colaboradores no Power Apps - Do zero!](https://www.youtube.com/watch?v=KgXX4MtrleU) <br>
 
