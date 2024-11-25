@@ -25,7 +25,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [POWER APPS CURSO COMPLETO](https://www.youtube.com/watch?v=8QhIGgrCQ9w&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5) - [[Base]] - OK <br>
 [Power Apps](https://www.youtube.com/watch?v=re6cDxjKh-8&list=PLXPHi4w15u6ePTkom_JFuM5hkKpsmCXg7) - [[Ordem Decrescente]]  Aula 44 - ... <br>
 [Curso Power Apps I](https://www.youtube.com/watch?v=c604m702efM&list=PLtMF1yCDaJFKiPwhXECMJKeNvuDvwm5eO) <br>
-[Power Apps: Desenvolvimento de Aplicativos Empresariais II](https://encurtador.com.br/8vnU8) <br>
+[Curso Power Apps II](https://encurtador.com.br/8vnU8) <br>
 [Curso Power Apps III](https://www.powerappscurso.com.br/) <br>
 
 Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0---Microsoft-Power-Automate) - Faça depois volte! <br>
