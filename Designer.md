@@ -8,3 +8,4 @@
 [POWER APPS - CONSTRUINDO UM MENU LATERAL - 2/2](https://www.youtube.com/watch?v=eePa9t-mKa0) <br>
 [How to Design MODERN looking PowerApps forms : Beginner to Advanced](https://www.youtube.com/watch?v=QntVPZtwH8E) <br>
 [Modern PowerApps Screen/UI Design- Beginner to Advanced](https://www.youtube.com/watch?v=dNGlFA6yNvg) <br>
+[Como usar componentes para acelerar seu Power Apps ](https://www.youtube.com/watch?v=iSe0F-7GJfE) <br>
