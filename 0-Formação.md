@@ -73,6 +73,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 
 **Formação profissional**
 
+[Formação Power Apps Canvas e Power Automate Cloud](https://vicotreinamentos.com.br/) <br>
 [Formação Mundo Power](https://mundopower.com.br/#price) - [[Cursos tops]] <br>
 [Formação Power App Disruptivo](https://disruptivosnapratica.com/formacao-power-apps-disruptivo/) <br>
 
