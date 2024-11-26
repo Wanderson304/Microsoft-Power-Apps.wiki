@@ -24,6 +24,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 
 [POWER APPS CURSO COMPLETO](https://www.youtube.com/watch?v=8QhIGgrCQ9w&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5) - [[Base]] - OK <br>
 [Power Apps](https://www.youtube.com/watch?v=re6cDxjKh-8&list=PLXPHi4w15u6ePTkom_JFuM5hkKpsmCXg7) - [[Ordem Decrescente]]  Aula 44 - 09:18 <br>
+[Power Apps - Biblioteca de Documentos Sharepoint ](https://www.youtube.com/watch?v=qYYa5kwRKSw&list=PLccPDYOglam2f2-u0gPlxf9DT2IUtzMOr) <br>
 [Curso Power Apps I](https://www.youtube.com/watch?v=c604m702efM&list=PLtMF1yCDaJFKiPwhXECMJKeNvuDvwm5eO) <br>
 [Curso Power Apps II](https://encurtador.com.br/8vnU8) <br>
 [Curso Power Apps III](https://www.powerappscurso.com.br/) <br>
