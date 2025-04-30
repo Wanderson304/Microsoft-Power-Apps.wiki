@@ -11,6 +11,7 @@
 [Criar relacionamentos, regras de negócios, cálculos e valores acumulados no Dataverse](https://learn.microsoft.com/pt-br/training/paths/create-relationships-common-data-service/) <br>
 [Integrar à Microsoft Power Platform e ao Dataverse](https://learn.microsoft.com/pt-br/training/paths/integrate-power-platform/) <br>
 [Quais as principais diferenças entre SharePoint x Dataverse?](https://www.youtube.com/watch?v=4kOITorpFZA) <br>
+[COMO MODELAR DADOS DO DATAVERSE NO MICROSOFT ACCESS PASSO A PASSO](https://www.youtube.com/watch?v=0rQJYMsc_nI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=19) - [[TOP]] <br>
 
 [[ Seguir para o próximo tópico da certificação PL-900 ]] <br>
 
