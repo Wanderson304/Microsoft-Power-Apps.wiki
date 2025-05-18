@@ -60,6 +60,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [POWER APPS - FILTRANDO CONTEÚDO DA GALERIA](https://www.youtube.com/watch?v=OZRLNJx8dhw) <br>
 [LABORATÓRIO LOW-CODE | MÁSCARA DE TEXTO PARA CPF/CNPJ E OUTROS | POWER APPS](https://www.youtube.com/watch?v=dq_vySp_RNQ) <br>
 [VALIDAÇÃO 2.0! COMO BLOQUEAR CARACTER ESPECIAL NO POWER APPS COM COLEÇÃO E FORALL, Char e Sequence](https://www.youtube.com/watch?v=TFcrf8b4UQM) <br>
+[Como realizar múltiplos filtros em tabelas ou galerias](https://www.youtube.com/watch?v=H7eHElZzKdE&t=5s) - [[TOP]] <br>
 
 **Consultor Funcional do Microsoft Power Platform**
 
